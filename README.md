@@ -95,7 +95,7 @@ Recent practice pieces:
 |---|---|
 | **Experience** | **System Engineer, Tata Consultancy Services** · Mar 2022 – May 2026 · Chennai<br/>Supported production infrastructure under strict change control, traced incidents to root cause with documented fixes, automated repetitive tasks, and wrote the runbooks and configuration documents the team worked from: the same discipline a drawing office applies to controlled documents. |
 | **Education** | **B.Tech, Mechanical Engineering** · Chadalawada Ramanamma Engineering College (JNTU Anantapur) · 2018–2021 · 86%<br/>**Diploma, Mechanical Engineering** · Sri Kalahasteeswara Institute of Technology · 2015–2018 · 78% |
-| **Training** | AutoCAD & SolidWorks · GD&T (PUMO Technovation, Chennai) · Sheet metal modelling: all completed |
+| **Training** | CATIA V5 · SolidWorks & AutoCAD · GD&T (PUMO Technovation, Chennai) · Sheet metal modelling: all completed |
 | **Languages** | English (fluent) · Telugu (fluent) · Hindi (intermediate) · Tamil (beginner) |
 
 <br/>
