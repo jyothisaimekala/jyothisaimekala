@@ -12,8 +12,7 @@
 
 <br/>
 
-I'm a mechanical engineer (B.Tech, 86%) who learned design by building: a roll cage frame study, an engine that runs on magnets, and parts I model, print and measure myself. After four years in IT at Tata Consultancy Services, I'm back in mechanical design full time.
-
+I'm a mechanical engineer (B.Tech, 86%) who learned design by building: a roll cage frame study, an engine that runs on magnets, and parts I model, print and measure myself.
 **Looking for:** an onsite, entry-level automotive design role in body and BIW, trim, chassis or EV. I'm based in Chennai and available immediately.
 
 <img src="assets/road.svg" width="100%" alt=""/>
@@ -102,14 +101,12 @@ I take written briefs from engineering students, work out the functional require
 
 | | |
 |---|---|
-| **CAD** | SolidWorks, AutoCAD, CATIA V5 (basics), 3D modelling, assembly design |
+| **CAD** | SolidWorks, AutoCAD, CATIA V5, 3D modelling, assembly design |
 | **Drawings** | GD&T, tolerances and fits, drafting and dimensioning |
 | **Manufacture** | Sheet metal modelling, material selection, design for manufacture |
-| **Analysis** | ANSYS modal analysis (basics) |
 | **Prototyping** | FDM 3D printing, Bambu Studio, design for printability, fit checking |
 | **Also** | Blender, technical documentation, Git and GitHub, MS Office |
 | **Training completed** | CATIA V5, SolidWorks and AutoCAD, GD&T (PUMO Technovation, Chennai), sheet metal modelling |
-| **Experience** | **System Engineer, Tata Consultancy Services**, Chennai, Mar 2022 – May 2026. Production support under strict change control: traced incidents to root cause, documented the fixes, and wrote the runbooks the team worked from. |
 | **Education** | **B.Tech, Mechanical Engineering**, Chadalawada Ramanamma Engineering College (JNTU Anantapur), 2018–2021, 86%<br/>**Diploma, Mechanical Engineering**, Sri Kalahasteeswara Institute of Technology, 2015–2018, 78% |
 | **Languages** | English and Telugu (fluent), Hindi (intermediate), Tamil (beginner) |
 
@@ -130,5 +127,3 @@ You've made it this far, so pick a colour.
 <a href="mailto:jyothisaimekala838@gmail.com"><b>jyothisaimekala838@gmail.com</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jyothisai-mechanical"><b>LinkedIn</b></a>
 
 </div>
-
-<div align="center"><sub><a href="assets/CREDITS.md">Image credits</a></sub></div>
