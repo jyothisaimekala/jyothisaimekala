@@ -131,4 +131,4 @@ You've made it this far, so pick a colour.
 
 </div>
 
-<sub>The car and motorcycle are artwork for this page, not portfolio projects. Car based on <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept">Car Concept</a> by Eric Chadwick, © 2024 Darmstadt Graphics Group GmbH, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, repainted, relit and animated with logos removed.</sub>
+<div align="center"><sub><a href="assets/CREDITS.md">Image credits</a></sub></div>
